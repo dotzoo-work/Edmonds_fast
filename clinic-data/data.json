@@ -1,0 +1,14 @@
+{
+  "timezone": "America/Los_Angeles",
+  "clinic_name": "Dr. Tomar Dental Clinic",
+  "phone": "425-775-5162",
+  "hours": {
+    "Monday": {"start": 7, "end": 18},
+    "Tuesday": {"start": 7, "end": 18},
+    "Wednesday": "closed",
+    "Thursday": {"start": 7, "end": 18},
+    "Friday": "closed",
+    "Saturday": "closed",
+    "Sunday": "closed"
+  }
+}
